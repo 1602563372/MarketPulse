@@ -1,0 +1,19 @@
+rules:
+- id: btc_low_60000
+  symbol: BTC-USDT
+  condition: above
+  target_price: 66000
+  enabled: true
+  cooldown_seconds: 60
+- id: eth_high_4000
+  symbol: ETH-USDT
+  condition: above
+  target_price: 4000
+  enabled: false
+  cooldown_seconds: 600
+- symbol: BTC-USDT
+  condition: below
+  target_price: 61000.0
+  enabled: true
+  cooldown_seconds: 600
+  id: btc_01
